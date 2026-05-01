@@ -1,0 +1,26 @@
+{
+  "name": "itch-market-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Itch.io game asset market research - discover opportunities by analyzing top sellers, tags, pricing, and competition density",
+  "type": "module",
+  "bin": {
+    "itch-market-mcp": "./build/index.js"
+  },
+  "main": "./build/index.js",
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "start": "node build/index.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["mcp", "itch.io", "game-assets", "market-research"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "cheerio": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
